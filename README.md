@@ -112,10 +112,10 @@ Cuarentena reciente (Sin emisión <47 días): </br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;255 PressTV 05-11-26</br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;701 ClaroSports 05-11-26</br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </br>
-Última revisión: 18-11-26 </br>
 
 Recientemente recuperados: </br>
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.1 Telesaltillo 06-12-26</br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12.1 Superchanel 06-12-26</br>
 
+Última revisión: 18-11-26 </br>
