@@ -104,10 +104,9 @@ Por último, algunos canales pueden tener un bloqueo restringido y pueden aparec
 
 En tiempo de gracia (Sin emisión <7 días): </br>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.3 Tlaxcala TV 16-11-26</br>
-
 Cuarentena reciente (Sin emisión <47 días): </br>
 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;10.3 Tlaxcala TV 16-11-26</br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;155 HispanTV 05-11-26</br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;255 PressTV 05-11-26</br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;701 ClaroSports 05-11-26</br>
