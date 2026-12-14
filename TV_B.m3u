@@ -453,7 +453,10 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63489eff90b9
 #EXTINF:-1 group-title="CINE", 532 Artflix
 https://amogonetworx-artflix-3-es.lg.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 group-title="CINE", 540 Pluto TV Cine acción
+#EXTINF:-1 group-title="CINE", 540 Pluto TV Cine estelar
+https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8
+
+#EXTINF:-1 group-title="CINE", 541 Pluto TV Cine acción
 https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8
 
 #EXTINF:-1 group-title="CINE", 559 Pluto TV Cine clásico
