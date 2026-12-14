@@ -453,6 +453,9 @@ https://epg.provider.plex.tv/library/parts/608049aefa2b8ae93c2c3a63-63489eff90b9
 #EXTINF:-1 group-title="CINE", 532 Artflix
 https://amogonetworx-artflix-3-es.lg.wurl.tv/playlist.m3u8
 
+#EXTINF:-1 group-title="CINE", 540 Pluto TV Cine clásico
+https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8
+
 #EXTINF:-1 group-title="CINE", 560 FreeTV Clásico
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=16199
 
