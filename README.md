@@ -118,4 +118,4 @@ Recientemente recuperados: </br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;12.1 Superchanel 06-12-26</br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;449 SagaMusic 16-12-26</br>
 
-Última revisión: 06-12-26 </br>
+Última revisión: 16-12-26 </br>
